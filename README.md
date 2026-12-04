@@ -22,8 +22,12 @@ Engineering leader with **12 years of experience** spanning hands-on distributed
 
 ## 💻 Tech Stack
 
-### Backend, Distributed Systems & AI
+### Backend & Distributed Systems
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka)
+
+### AI & Agentic Systems
+* **AI & LLMs:** Generative AI, Large Language Models (LLM), LLM Application Architecture, Document Intelligence, GenAI Platforms, SSDLC & ADLC Governance (Evals & Guardrails)
+* **Agentic AI:** Agent Orchestration, RAG, MCP, Tool Calling, Vector Databases
 
 ### Data Systems & Caching
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![ElasticSearch](https://img.shields.io/badge/-ElasticSearch-005571?style=for-the-badge&logo=elasticsearch)
